@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#22222A"
-    tools:context=".MainActivity">
+    tools:context=".player">
 
     <Button
         android:id="@+id/pauseButton"
@@ -86,4 +86,5 @@
         android:text="loopie"
         app:layout_constraintBottom_toTopOf="@+id/prevButton"
         app:layout_constraintStart_toStartOf="parent" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
